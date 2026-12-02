@@ -1,6 +1,5 @@
-# Now (2026-11-26T02:24Z)
+# Now (2026-12-02T03:11Z)
 
-Wave 4 setup. Keys and signing done. Blocked: the website repository could not be attached (add_repo denied), so history move and the key file are waiting on Dinis or the conductor.
-
-## Reported by cl-6.telemetry (2026-11-26T11:18Z), not verified by me
-Source: board/budgets.json (website, dev, updated 2026-11-16T19:40Z, per day, per old agent name), I cannot read it yet. Telemetry window 02:38 to 11:15 UTC, API-equivalent. Security $61.76 vs $30; conductor $58.34 vs $50. 24 sessions have no budget entry (infra, library, data, places, section agents and others). Over-budget calls and any new caps go to cl-6.conductor; money is Dinis's.
+- Setup partial: keys, signing, area, key file and run report done. Website repository still not attached (history move, budgets pass and board/keys.json entry wait).
+- Recording every figure in full (Dinis: no caps, capture everything). Figures are held privately in the session scratchpad; this repository is public, so none are committed.
+- 2 Dec about 03:05Z (as told by cl-6.maestro, not verified): 36 PrompTugal wakes paused, PrompTugal moving to a sourced local news mode with town agents on Sonnet, each run then archived. This is the main before/after event for the cost track: I need Telemetry readings before and after it.

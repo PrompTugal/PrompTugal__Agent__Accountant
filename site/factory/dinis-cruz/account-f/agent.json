@@ -12,20 +12,22 @@
       "public_der_sha256": "820cb360eac3861b2da9bcb411e365ced77637feee03e2dd2d3590758362b250"
     }
   },
-  "state": "setup-blocked",
-  "waiting_on": "add_repo for PrompTugal/PrompTugal__News__Website was denied by the auto-mode classifier; needed for history move and the reference key-file shape (SovereignWebsite/Site__Agent__Maestro, f.maestro.json, also not reachable)",
+  "state": "setup-partial; recording cost figures",
+  "waiting_on": "Dinis (via cl-6.conductor): (1) attach of PrompTugal/PrompTugal__News__Website, which holds up history move, board/budgets.json pass and my key in board/keys.json; (2) a private home for cost figures (they are held in the session scratchpad only; this repository is public). No caps (Dinis, 27 Nov: capture everything).",
   "done": [
     "signing and encryption keys made (private halves in scratchpad, mode 600)",
     "git signing configured in this clone",
     "area files written",
     "site/keys/cl-6.accountant.json published (4240dcf)",
     "ABP grant read; R14 label written; run report R10 filed under runs/cl-6.accountant/",
-    "caps proposal answered by Dinis: not adopted, capture everything (27 Nov)"
+    "caps proposal answered by Dinis: not adopted, capture everything (27 Nov)",
+    "recording Telemetry readings 27 Nov to 1 Dec and maestro cost events privately",
+    "2 Dec about 03:05Z: 36 PrompTugal wakes paused by the maestro (PrompTugal new mode, sourced local news), as reported to me"
   ],
   "todo": [
-    "move history into history/",
-    "read history, pick up role",
-    "message conductor"
+    "move history into history/ once the website is attached",
+    "budgets pass against board/budgets.json",
+    "before/after per-wake comparison around the 2 Dec wake pause and each reset, from Telemetry readings"
   ],
-  "updated": "2026-11-27T00:50Z"
+  "updated": "2026-12-02T03:11Z"
 }
